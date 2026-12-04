@@ -4,7 +4,7 @@
   "data": {
    "uid": 830087,
    "dkey": "94a6533221e003b9a1b60b8dd5246344",
-   "updated_at": 1796284986,
+   "updated_at": 1796398165,
    "version": "11.5.576",
    "site_data_url_template": "https://script.crazyegg.com/pages/data-scripts/0083/0087/site/SITENAME.json",
    "site_sampling_url_template": "https://script.crazyegg.com/pages/data-scripts/0083/0087/sampling/SITENAME.json",
@@ -43,7 +43,7 @@
    "thirdparty_script_url": "https://script.crazyegg.com/pages/versioned/thirdparty-scripts/6fe5101ffa32e66e4debad675c8eea66.js",
    "remote_script_url": "https://script.crazyegg.com/pages/versioned/remote-scripts/81d1701dbc9e7f7bf421387273c9c389.js",
    "remote_host_url": "https://script.crazyegg.com/pages/remote-host.html?common=https%3A%2F%2Fscript.crazyegg.com%2Fpages%2Fversioned%2Fcommon-scripts%2Ffa28f09c95d78edf3907ccf807f31c79.js&thirdparty=https%3A%2F%2Fscript.crazyegg.com%2Fpages%2Fversioned%2Fthirdparty-scripts%2F6fe5101ffa32e66e4debad675c8eea66.js&remote=https%3A%2F%2Fscript.crazyegg.com%2Fpages%2Fversioned%2Fremote-scripts%2F81d1701dbc9e7f7bf421387273c9c389.js",
-   "sites": "%8&4!}%|%]!}$<$5$7$1$;$7$7$,!}&%%?&$%^!}$<!}&(&-&!&!%?&(%?&*&,$.%[&&&$!}$,!}%[&&&&%~%|%^${&&&$%?%|&%!}$<!}&(&-&!&!%?&(%?&*&,$.%[&&&$!}$,!}&+%^&+&+%|&&&%%.%^%[&&&*%]%|&%%`!}$<&,&*&-%^$,!}&0%^%@$^&%%?&!&2&,%|%[&+!}$<&,&*&-%^$,!}&+%^&,&,%|&%%`&+!}$<&4!}%|%`&%&&&*%^${&%&,!}$<&,&*&-%^$,!}%?&-&,&&%$%]%^&%&,%|%_&2!}$<%_%?&!&+%^$,!}&-&+%^%0%^%[&-&*%^$`&&&&%~%|%^&+!}$<%_%?&!&+%^$,!}%@&!&&%[%~%$&(%(%|&+&,!}$<!}$7$9$.$;$4$.$2$4$5$.$2$4$5%9&%$2$9$;$.$3$1$4$.$2$8$5$.$2$3$9%9&%$3$1$2$.$2$8$6$.$2$4$3$.$3$2%9&%$2$;$3$.$2$7$9$.$1$.$3$2$8%9&%$2$;$3$.$2$7$9$.$1$.$2$6$6%9&%$8$6$.$8$3$.$2$8$4$.$9%9&%$2$;$3$.$2$7$9$.$1$.$3$2$;%9&%$8$5$.$2$4$;$.$3$4$6$.$2%9&%$8$5$.$9$4$.$2$1$6$.$7$5%9&%$2$3$.$3$2$;$.$6$6$.$2$-$2$3$.$3$2$;$.$6$6$.$3$6$5!}$,!}%]%^%_%?&-&!&,$`&-&*&*%^&%%[&2!}$<&%&-&!&!$,!}%^&1&(&!%|%[%|&,$^%`%^&%&,!}$<%_%?&!&+%^&6$,!}&*%^%[&&&*%]%|&%%`%0%^&,&,%|&%%`&+!}$<&4!}&(%?%`%^%1%?&*%`%^&,%|&%%`$|&%%?%@&!%^%]!}$<%_%?&!&+%^$,!}&(%?%`%^%1%?&*%`%^&,%|&%%`%2&*&!&+!}$<%8%;$,!}&*&-&!%^&+!}$<%8%;$,!}&$%?&+%~$|&!%^&$%^&%&,&+!}$<!}%8%;!}$,!}&+%?&$&(&!%|&%%`%0&,&*%?&,%^%`&2!}$<!}&-&%%|%_&&&*&$!}$,!}&+%?&$&(&!%|&%%`%*&-&$%.%^%[&&&*%]%|&%%`&+!}$<&%&-&!&!$,!}&+%?&$&(&!%|&%%`%0&,%?&*&,${%?&,%^!}$<&%&-&!&!$,!}&+%?&$&(&!%|&%%`%0&,%?&*&,${%?&,%^%2&%%|&1!}$<&%&-&!&!$,!}&+%?&$&(&!%|&%%`$|&%%]${%?&,%^!}$<&%&-&!&!$,!}&+%?&$&(&!%|&%%`$|&%%]${%?&,%^%2&%%|&1!}$<&%&-&!&!$,!}&+%?&$&(&!%|&%%`%2&(%]%?&,%^%]$^&,!}$<&%&-&!&!$,!}%^&%%]%0%^&+&+%|&&&%%+&%$_&!&&%[%~%^%]%2&*&!!}$<%_%?&!&+%^$,!}%@&!&&%[%~%^%]%2&*&!&+!}$<%8%;$,!}%@&!&&%[%~%^%]%.&-&!%^&+!}$<%8%;$,!}&(&*%^$`%?%[%{%^%$&$%?%`%^&+!}$<%_%?&!&+%^$,!}&*%^%[&&&*%]%$%_&*%?&$%^&+!}$<%_%?&!&+%^$,!}%{%|%]%^%$%_&*%?&$%^&+!}$<%_%?&!&+%^$,!}&+%?&$&(&!%|&%%`$`&&&$&(&!%^&,%^%]$^&,!}$<&%&-&!&!&6$,!}&0%^%@%=%?&%%?&!&2&,%|%[&+%=&*%?&,%|&&!}$<$8$,!}&*%^%[&&&*%]%|&%%`%=&*%?&,%|&&!}$<$4$1$4$,!}%]&2&%%?&$%|%[$~&&%?&!&+!}$<&,&*&-%^&6%;",
+   "sites": "%8&4!}%|%]!}$<$5$7$1$;$7$7$,!}&%%?&$%^!}$<!}&(&-&!&!%?&(%?&*&,$.%[&&&$!}$,!}%[&&&&%~%|%^${&&&$%?%|&%!}$<!}&(&-&!&!%?&(%?&*&,$.%[&&&$!}$,!}&+%^&+&+%|&&&%%.%^%[&&&*%]%|&%%`!}$<&,&*&-%^$,!}&0%^%@$^&%%?&!&2&,%|%[&+!}$<&,&*&-%^$,!}&+%^&,&,%|&%%`&+!}$<&4!}%|%`&%&&&*%^${&%&,!}$<&,&*&-%^$,!}%?&-&,&&%$%]%^&%&,%|%_&2!}$<%_%?&!&+%^$,!}&-&+%^%0%^%[&-&*%^$`&&&&%~%|%^&+!}$<%_%?&!&+%^$,!}%@&!&&%[%~%$&(%(%|&+&,!}$<!}$7$9$.$;$4$.$2$4$5$.$2$4$5%9&%$2$9$;$.$3$1$4$.$2$8$5$.$2$3$9%9&%$3$1$2$.$2$8$6$.$2$4$3$.$3$2%9&%$2$;$3$.$2$7$9$.$1$.$3$2$8%9&%$2$;$3$.$2$7$9$.$1$.$2$6$6%9&%$8$6$.$8$3$.$2$8$4$.$9%9&%$2$;$3$.$2$7$9$.$1$.$3$2$;%9&%$8$5$.$2$4$;$.$3$4$6$.$2%9&%$8$5$.$9$4$.$2$1$6$.$7$5%9&%$2$3$.$3$2$;$.$6$6$.$2$-$2$3$.$3$2$;$.$6$6$.$3$6$5!}$,!}%]%^%_%?&-&!&,$`&-&*&*%^&%%[&2!}$<&%&-&!&!$,!}%^&1&(&!%|%[%|&,$^%`%^&%&,!}$<%_%?&!&+%^&6$,!}&*%^%[&&&*%]%|&%%`%0%^&,&,%|&%%`&+!}$<&4!}&(%?%`%^%1%?&*%`%^&,%|&%%`$|&%%?%@&!%^%]!}$<%_%?&!&+%^$,!}&(%?%`%^%1%?&*%`%^&,%|&%%`%2&*&!&+!}$<%8%;$,!}&*&-&!%^&+!}$<%8%;$,!}&$%?&+%~$|&!%^&$%^&%&,&+!}$<!}%8%;!}$,!}&+%?&$&(&!%|&%%`%0&,&*%?&,%^%`&2!}$<!}&-&%%|%_&&&*&$!}$,!}&+%?&$&(&!%|&%%`%*&-&$%.%^%[&&&*%]%|&%%`&+!}$<&%&-&!&!$,!}&+%?&$&(&!%|&%%`%0&,%?&*&,${%?&,%^!}$<&%&-&!&!$,!}&+%?&$&(&!%|&%%`%0&,%?&*&,${%?&,%^%2&%%|&1!}$<&%&-&!&!$,!}&+%?&$&(&!%|&%%`$|&%%]${%?&,%^!}$<&%&-&!&!$,!}&+%?&$&(&!%|&%%`$|&%%]${%?&,%^%2&%%|&1!}$<&%&-&!&!$,!}&+%?&$&(&!%|&%%`%2&(%]%?&,%^%]$^&,!}$<&%&-&!&!$,!}%^&%%]%0%^&+&+%|&&&%%+&%$_&!&&%[%~%^%]%2&*&!!}$<%_%?&!&+%^$,!}%@&!&&%[%~%^%]%2&*&!&+!}$<%8%;$,!}%@&!&&%[%~%^%]%.&-&!%^&+!}$<%8%;$,!}&(&*%^$`%?%[%{%^%$&$%?%`%^&+!}$<%_%?&!&+%^$,!}&*%^%[&&&*%]%$%_&*%?&$%^&+!}$<%_%?&!&+%^$,!}%{%|%]%^%$%_&*%?&$%^&+!}$<%_%?&!&+%^$,!}&+%?&$&(&!%|&%%`$`&&&$&(&!%^&,%^%]$^&,!}$<&%&-&!&!&6$,!}&0%^%@%=%?&%%?&!&2&,%|%[&+%=&*%?&,%|&&!}$<$4$2$,!}&*%^%[&&&*%]%|&%%`%=&*%?&,%|&&!}$<$4$1$4$,!}%]&2&%%?&$%|%[$~&&%?&!&+!}$<&,&*&-%^&6%;",
    "segments": [],
    "global_ip_block_list": "$7$9$.$;$4$.$2$4$5$.$2$4$5!.$2$9$;$.$3$1$4$.$2$8$5$.$2$3$9!.$3$1$2$.$2$8$6$.$2$4$3$.$3$2!.$2$;$3$.$2$7$9$.$1$.$3$2$8!.$2$;$3$.$2$7$9$.$1$.$2$6$6!.$8$6$.$8$3$.$2$8$4$.$9!.$2$;$3$.$2$7$9$.$1$.$3$2$;!.$8$5$.$2$4$;$.$3$4$6$.$2!.$8$5$.$9$4$.$2$1$6$.$7$5!.$2$3$.$3$2$;$.$6$6$.$2$-$2$3$.$3$2$;$.$6$6$.$3$6$5",
    "is_using_ip_blocking": true,
@@ -117,16 +117,16 @@
   "url": "https://script.crazyegg.com/pages/data-scripts/0083/0087/sampling/www.pullapart.com.json?t=1",
   "data": {
    "version": "11.5.576",
-   "sites_sampling": "%8&4!}%|%]!}$<$5$7$1$;$7$7$,!}&%%?&$%^!}$<!}&(&-&!&!%?&(%?&*&,$.%[&&&$!}$,!}&0%^%@%=%?&%%?&!&2&,%|%[&+%=&*%?&,%|&&!}$<$8$,!}&*%^%[&&&*%]%|&%%`%=&*%?&,%|&&!}$<$4$1$4&6%;"
+   "sites_sampling": "%8&4!}%|%]!}$<$5$7$1$;$7$7$,!}&%%?&$%^!}$<!}&(&-&!&!%?&(%?&*&,$.%[&&&$!}$,!}&0%^%@%=%?&%%?&!&2&,%|%[&+%=&*%?&,%|&&!}$<$4$2$,!}&*%^%[&&&*%]%|&%%`%=&*%?&,%|&&!}$<$4$1$4&6%;"
   }
  },
  {
   "url": "https://cdn-cookieyes.com/common/iab-gvl-v3.json",
   "data": {
    "gvlSpecificationVersion": 3,
-   "vendorListVersion": 187,
+   "vendorListVersion": 188,
    "tcfPolicyVersion": 5,
-   "lastUpdated": "2026-11-26T16:00:19Z",
+   "lastUpdated": "2026-12-03T16:00:19Z",
    "purposes": {
     "1": {
      "id": 1,
@@ -11841,7 +11841,7 @@
     },
     "315": {
      "id": 315,
-     "name": "Celtra Inc.",
+     "name": "Celtra Inc",
      "purposes": [
       2,
       4,
@@ -18415,21 +18415,17 @@
      "name": "Kairos Fire",
      "purposes": [
       1,
-      2,
+      3,
       7,
-      8,
       9,
       10
      ],
      "legIntPurposes": [],
-     "flexiblePurposes": [
-      7,
-      8,
-      9,
-      10
-     ],
+     "flexiblePurposes": [],
      "specialPurposes": [],
-     "features": [],
+     "features": [
+      1
+     ],
      "specialFeatures": [
       1
      ],
@@ -18440,28 +18436,26 @@
       {
        "langId": "en",
        "privacy": "https://kairosfire.com/privacy-policy/",
-       "legIntClaim": "https://kairosfire.com/term-of-use/"
+       "legIntClaim": ""
       },
       {
        "langId": "fr",
        "privacy": "https://kairosfire.com/privacy-policy/",
-       "legIntClaim": "https://kairosfire.com/term-of-use/"
+       "legIntClaim": ""
       }
      ],
      "usesNonCookieAccess": true,
      "dataRetention": {
       "stdRetention": 395,
-      "purposes": {
-       "2": 390
-      },
+      "purposes": {},
       "specialPurposes": {}
      },
      "dataDeclaration": [
-      1,
       2,
       3,
       8,
       9,
+      10,
       11
      ],
      "deviceStorageDisclosureUrl": "https://iab.kairosfire.com/kairos_device_storage_disclosure.json"
@@ -19600,7 +19594,7 @@
        "8": 548
       },
       "specialPurposes": {
-       "1": 0,
+       "1": 30,
        "2": 548,
        "3": 0
       }
@@ -20410,13 +20404,13 @@
      "urls": [
       {
        "langId": "en",
-       "privacy": "https://truedata.co/assets/TrueData-Privacy-Policy.pdf",
-       "legIntClaim": "https://truedata.co/assets/TrueData-Privacy-Policy.pdf"
+       "privacy": "https://truedata.co/privacy.html",
+       "legIntClaim": "https://truedata.co/privacy.html"
       },
       {
        "langId": "en",
-       "privacy": "https://truedata.co/assets/TrueData-Advertising-Privacy-Policy.pdf",
-       "legIntClaim": "https://truedata.co/assets/TrueData-Advertising-Privacy-Policy.pdf"
+       "privacy": "https://truedata.co/advertising-privacy.html",
+       "legIntClaim": "https://truedata.co/advertising-privacy.html"
       }
      ],
      "usesNonCookieAccess": true,
@@ -23943,10 +23937,12 @@
      "legIntPurposes": [],
      "flexiblePurposes": [],
      "specialPurposes": [
+      1,
       2
      ],
      "features": [
       1,
+      2,
       3
      ],
      "specialFeatures": [
@@ -23973,8 +23969,10 @@
       2,
       3,
       4,
+      6,
       8,
       9,
+      10,
       11
      ],
      "deviceStorageDisclosureUrl": "https://www.axprtbggl.com/deviceStorage.json"
@@ -28905,7 +28903,7 @@
     },
     "867": {
      "id": 867,
-     "name": "Mintegral International Limited",
+     "name": "Mintegral",
      "purposes": [
       1,
       3,
@@ -30152,6 +30150,8 @@
       3
      ],
      "features": [
+      1,
+      2,
       3
      ],
      "specialFeatures": [
@@ -30176,6 +30176,7 @@
      "dataDeclaration": [
       1,
       2,
+      3,
       4,
       6,
       8,
@@ -31328,19 +31329,16 @@
      "name": "INIS sp. zo.o.",
      "purposes": [
       1,
+      2,
       3,
       4,
       5,
       6,
       7,
-      8,
-      10
-     ],
-     "legIntPurposes": [],
-     "flexiblePurposes": [
-      7,
       8
      ],
+     "legIntPurposes": [],
+     "flexiblePurposes": [],
      "specialPurposes": [],
      "features": [],
      "specialFeatures": [],
@@ -31359,9 +31357,7 @@
      "dataRetention": {
       "stdRetention": 30,
       "purposes": {
-       "3": 365,
-       "5": 365,
-       "10": 365
+       "5": 365
       },
       "specialPurposes": {}
      },
@@ -35441,15 +35437,20 @@
      ],
      "usesNonCookieAccess": false,
      "dataRetention": {
-      "stdRetention": 180,
-      "purposes": {},
+      "stdRetention": 90,
+      "purposes": {
+       "2": 2,
+       "9": 7
+      },
       "specialPurposes": {}
      },
      "dataDeclaration": [
       1,
-      3
+      3,
+      4,
+      5
      ],
-     "deviceStorageDisclosureUrl": "https://ads.sqadsrvr.com/GDPR-Transparency-and-Consent-Framework/vendor.json"
+     "deviceStorageDisclosureUrl": "https://onemarket.sqreemtech.com/GDPR-Transparency-and-Consent-Framework/vendor.json"
     },
     "1043": {
      "id": 1043,
@@ -39591,7 +39592,6 @@
       2,
       3,
       4,
-      6,
       7,
       8,
       9,
@@ -39601,7 +39601,8 @@
      "legIntPurposes": [],
      "flexiblePurposes": [],
      "specialPurposes": [
-      1
+      1,
+      2
      ],
      "features": [
       1,
@@ -41589,20 +41590,27 @@
      "legIntPurposes": [
       2,
       7,
+      8,
+      9,
       10
      ],
      "flexiblePurposes": [],
      "specialPurposes": [
+      1,
       2,
       3
      ],
      "features": [
+      1,
+      2,
       3
      ],
-     "specialFeatures": [],
-     "cookieMaxAgeSeconds": null,
-     "usesCookies": false,
-     "cookieRefresh": false,
+     "specialFeatures": [
+      1
+     ],
+     "cookieMaxAgeSeconds": 31536000,
+     "usesCookies": true,
+     "cookieRefresh": true,
      "urls": [
       {
        "langId": "en",
@@ -41612,9 +41620,10 @@
      ],
      "usesNonCookieAccess": true,
      "dataRetention": {
-      "stdRetention": 1095,
+      "stdRetention": 548,
       "purposes": {},
       "specialPurposes": {
+       "1": 365,
        "2": 365,
        "3": 365
       }
@@ -41622,7 +41631,14 @@
      "dataDeclaration": [
       1,
       2,
+      3,
+      4,
+      5,
       6,
+      7,
+      8,
+      9,
+      10,
       11
      ],
      "deviceStorageDisclosureUrl": "https://docs.arcspan.com/arcspan.json"
@@ -46950,7 +46966,10 @@
      ],
      "legIntPurposes": [],
      "flexiblePurposes": [],
-     "specialPurposes": [],
+     "specialPurposes": [
+      1,
+      2
+     ],
      "features": [],
      "specialFeatures": [],
      "overflow": {
@@ -46968,12 +46987,18 @@
      ],
      "usesNonCookieAccess": true,
      "dataRetention": {
-      "stdRetention": 365,
       "purposes": {
+       "2": 365,
+       "7": 365,
+       "8": 365,
        "9": 180,
-       "10": 180
+       "10": 180,
+       "11": 365
       },
-      "specialPurposes": {}
+      "specialPurposes": {
+       "1": 180,
+       "2": 180
+      }
      },
      "dataDeclaration": [
       1,
@@ -49615,6 +49640,7 @@
      "name": "PGAM Media LLC",
      "purposes": [
       1,
+      2,
       3,
       4,
       5,
@@ -49625,7 +49651,9 @@
       10
      ],
      "legIntPurposes": [],
-     "flexiblePurposes": [],
+     "flexiblePurposes": [
+      2
+     ],
      "specialPurposes": [
       3
      ],
@@ -50264,22 +50292,21 @@
       1,
       2,
       3,
-      4,
       5,
-      6,
-      9,
-      11
-     ],
-     "legIntPurposes": [
       7,
       8,
-      10
+      9,
+      10,
+      11
      ],
+     "legIntPurposes": [],
      "flexiblePurposes": [],
      "specialPurposes": [
-      1
+      1,
+      2
      ],
      "features": [
+      1,
       3
      ],
      "specialFeatures": [],
@@ -55379,10 +55406,7 @@
      "id": 1467,
      "name": "LoudEcho",
      "purposes": [
-      1,
-      3,
-      5,
-      6
+      1
      ],
      "legIntPurposes": [
       2,
@@ -55400,9 +55424,7 @@
       2,
       3
      ],
-     "features": [
-      1
-     ],
+     "features": [],
      "specialFeatures": [],
      "overflow": {
       "httpGetLimit": 32
@@ -55420,14 +55442,8 @@
      "usesNonCookieAccess": true,
      "dataRetention": {
       "stdRetention": 720,
-      "purposes": {
-       "9": 1825,
-       "10": 1825
-      },
-      "specialPurposes": {
-       "1": 1825,
-       "3": 1825
-      }
+      "purposes": {},
+      "specialPurposes": {}
      },
      "dataDeclaration": [
       1,
@@ -55435,7 +55451,6 @@
       3,
       6,
       8,
-      10,
       11
      ],
      "deviceStorageDisclosureUrl": "https://www.loudecho.ai/cookies_disclosure.json"
@@ -58501,7 +58516,7 @@
        "legIntClaim": "https://panxo.ai/legal/legitimate-interest"
       }
      ],
-     "usesNonCookieAccess": false,
+     "usesNonCookieAccess": true,
      "dataRetention": {
       "stdRetention": 365,
       "purposes": {
@@ -58512,6 +58527,7 @@
      },
      "dataDeclaration": [
       1,
+      2,
       3,
       6,
       8,
@@ -63667,7 +63683,7 @@
       2,
       11
      ],
-     "deviceStorageDisclosureUrl": "https://thank-you-assets.s3.eu-west-1.amazonaws.com/tya-device-storage-disclosure.json"
+     "deviceStorageDisclosureUrl": "https://assets.thankyouanalytics.com/tya-device-storage-disclosure.json"
     },
     "1631": {
      "id": 1631,
@@ -65836,6 +65852,58 @@
      ],
      "deviceStorageDisclosureUrl": "https://static.cmngrp.com/device-storage.json"
     },
+    "1671": {
+     "id": 1671,
+     "name": "Bidplay Technologies LTD",
+     "purposes": [],
+     "legIntPurposes": [
+      2,
+      7,
+      9,
+      10
+     ],
+     "flexiblePurposes": [
+      2,
+      7,
+      9,
+      10
+     ],
+     "specialPurposes": [
+      1,
+      2
+     ],
+     "features": [
+      3
+     ],
+     "specialFeatures": [
+      2
+     ],
+     "cookieMaxAgeSeconds": null,
+     "usesCookies": false,
+     "cookieRefresh": false,
+     "urls": [
+      {
+       "langId": "en",
+       "privacy": "https://bidplay.ai/privacy-policy",
+       "legIntClaim": "https://bidplay.ai/privacy-policy"
+      }
+     ],
+     "usesNonCookieAccess": false,
+     "dataRetention": {
+      "stdRetention": 365,
+      "purposes": {},
+      "specialPurposes": {}
+     },
+     "dataDeclaration": [
+      1,
+      2,
+      3,
+      4,
+      8,
+      11
+     ],
+     "deviceStorageDisclosureUrl": "https://bidplay.ai/devicestorage.json"
+    },
     "1673": {
      "id": 1673,
      "name": "TapMind Technologies Private Limited",
@@ -66083,6 +66151,123 @@
       6
      ],
      "deviceStorageDisclosureUrl": "https://beaconmetrics.app/device-storage.json"
+    },
+    "1678": {
+     "id": 1678,
+     "name": "AD4HEALTH",
+     "purposes": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      9
+     ],
+     "legIntPurposes": [],
+     "flexiblePurposes": [],
+     "specialPurposes": [
+      1,
+      2
+     ],
+     "features": [
+      1,
+      2
+     ],
+     "specialFeatures": [],
+     "cookieMaxAgeSeconds": null,
+     "usesCookies": false,
+     "cookieRefresh": false,
+     "urls": [
+      {
+       "langId": "fr",
+       "privacy": "https://www.ad4health.com/privacy-policy-advertising",
+       "legIntClaim": "https://www.ad4health.com/privacy-policy-advertising#interet-legitime"
+      },
+      {
+       "langId": "en",
+       "privacy": "https://www.ad4health.com/en/privacy-policy-advertising",
+       "legIntClaim": "https://www.ad4health.com/en/privacy-policy-advertising#legitimate-interest"
+      }
+     ],
+     "usesNonCookieAccess": false,
+     "dataRetention": {
+      "stdRetention": 395,
+      "purposes": {},
+      "specialPurposes": {}
+     },
+     "dataDeclaration": [
+      1,
+      2,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11
+     ],
+     "deviceStorageDisclosureUrl": "https://pan.docdisplay.fr/static/tcf/device-storage.json"
+    },
+    "1679": {
+     "id": 1679,
+     "name": "ADTECH LAB d.o.o.",
+     "purposes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "legIntPurposes": [
+      7,
+      8,
+      9,
+      10
+     ],
+     "flexiblePurposes": [
+      7,
+      8,
+      9
+     ],
+     "specialPurposes": [
+      1,
+      2
+     ],
+     "features": [
+      1
+     ],
+     "specialFeatures": [],
+     "cookieMaxAgeSeconds": 34560000,
+     "usesCookies": true,
+     "cookieRefresh": true,
+     "urls": [
+      {
+       "langId": "en",
+       "privacy": "https://dmp.adtechlab.eu/privacy",
+       "legIntClaim": "https://dmp.adtechlab.eu/privacy"
+      },
+      {
+       "langId": "hr",
+       "privacy": "https://dmp.adtechlab.eu/privacy/hr",
+       "legIntClaim": "https://dmp.adtechlab.eu/privacy/hr"
+      }
+     ],
+     "usesNonCookieAccess": true,
+     "dataRetention": {
+      "stdRetention": 397,
+      "purposes": {},
+      "specialPurposes": {}
+     },
+     "dataDeclaration": [
+      1,
+      2,
+      3,
+      6,
+      8,
+      10,
+      11
+     ],
+     "deviceStorageDisclosureUrl": "https://dmp.adtechlab.eu/devicestorage.json"
     }
    },
    "googleVendors": {
@@ -71651,36 +71836,6 @@
   }
  },
  {
-  "url": "https://enterpriseservice.pullapart.com/Location/12",
-  "data": {
-   "locationID": 12,
-   "locationName": "Lafayette",
-   "address1": "207 Galbert Road",
-   "address2": "",
-   "cityName": "Lafayette",
-   "stateName": "LA",
-   "zip": "70506",
-   "siteTypeID": 3,
-   "phone": "337-237-7370",
-   "phoneCarBuying": "770-892-6121",
-   "phoneUsedCar": "337-443-4888",
-   "taxRate": 0.09,
-   "warrantyDays": 32,
-   "coreDays": 32,
-   "allowsCashReturns": 0,
-   "email": "lafayette@pullapart.com",
-   "passcodeForMiscItems": "False",
-   "retailEmail": "lft1Retail@pullapart.com",
-   "environmentalFeeCap": 1000000.0,
-   "environmentalFeeRate": 0.1,
-   "locationShortName": "lft1",
-   "dateCreated": "0001-01-01T00:00:00",
-   "dateModified": "0001-01-01T00:00:00",
-   "timeZoneId": 0,
-   "honorsDayLightSavingsTime": 0
-  }
- },
- {
   "url": "https://enterpriseservice.pullapart.com/Location?siteTypeID=-1",
   "data": [
    {
@@ -72631,555 +72786,361 @@
   ]
  },
  {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187605&lineID=1&programID=35&imageIndex=1",
+  "url": "https://enterpriseservice.pullapart.com/Location/12",
   "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202154336_12_1187605_1.png",
-   "filePath": ""
-  }
- },
- {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187605&lineID=1&programID=35&imageIndex=1",
-  "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202154336_12_1187605_1.png",
-   "filePath": ""
-  }
- },
- {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187583&lineID=1&programID=35&imageIndex=1",
-  "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202154947_12_1187583_1.png",
-   "filePath": ""
-  }
- },
- {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187583&lineID=1&programID=35&imageIndex=1",
-  "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202154947_12_1187583_1.png",
-   "filePath": ""
-  }
- },
- {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187627&lineID=1&programID=35&imageIndex=1",
-  "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202155000_12_1187627_1.png",
-   "filePath": ""
-  }
- },
- {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187627&lineID=1&programID=35&imageIndex=1",
-  "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202155000_12_1187627_1.png",
-   "filePath": ""
-  }
- },
- {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187623&lineID=1&programID=35&imageIndex=1",
-  "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202154435_12_1187623_1.png",
-   "filePath": ""
-  }
- },
- {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187623&lineID=1&programID=35&imageIndex=1",
-  "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202154435_12_1187623_1.png",
-   "filePath": ""
-  }
- },
- {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187632&lineID=1&programID=35&imageIndex=1",
-  "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202153639_12_1187632_1.png",
-   "filePath": ""
-  }
- },
- {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187632&lineID=1&programID=35&imageIndex=1",
-  "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202153639_12_1187632_1.png",
-   "filePath": ""
-  }
- },
- {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187522&lineID=1&programID=35&imageIndex=1",
-  "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202153736_12_1187522_1.png",
-   "filePath": ""
-  }
- },
- {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187522&lineID=1&programID=35&imageIndex=1",
-  "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202153736_12_1187522_1.png",
-   "filePath": ""
-  }
- },
- {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187599&lineID=1&programID=35&imageIndex=1",
-  "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202154354_12_1187599_1.png",
-   "filePath": ""
-  }
- },
- {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187599&lineID=1&programID=35&imageIndex=1",
-  "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202154354_12_1187599_1.png",
-   "filePath": ""
-  }
- },
- {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187574&lineID=1&programID=35&imageIndex=1",
-  "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202153347_12_1187574_1.png",
-   "filePath": ""
-  }
- },
- {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187574&lineID=1&programID=35&imageIndex=1",
-  "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202153347_12_1187574_1.png",
-   "filePath": ""
-  }
- },
- {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187596&lineID=1&programID=35&imageIndex=1",
-  "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202153359_12_1187596_1.png",
-   "filePath": ""
-  }
- },
- {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187596&lineID=1&programID=35&imageIndex=1",
-  "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202153359_12_1187596_1.png",
-   "filePath": ""
-  }
- },
- {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187624&lineID=1&programID=35&imageIndex=1",
-  "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202153223_12_1187624_1.png",
-   "filePath": ""
-  }
- },
- {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187624&lineID=1&programID=35&imageIndex=1",
-  "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202153223_12_1187624_1.png",
-   "filePath": ""
-  }
- },
- {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187622&lineID=1&programID=35&imageIndex=1",
-  "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202152922_12_1187622_1.png",
-   "filePath": ""
-  }
- },
- {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187622&lineID=1&programID=35&imageIndex=1",
-  "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202152922_12_1187622_1.png",
-   "filePath": ""
-  }
- },
- {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187483&lineID=1&programID=35&imageIndex=1",
-  "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202154524_12_1187483_1.png",
-   "filePath": ""
-  }
- },
- {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187483&lineID=1&programID=35&imageIndex=1",
-  "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202154524_12_1187483_1.png",
-   "filePath": ""
-  }
- },
- {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187341&lineID=1&programID=35&imageIndex=1",
-  "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202154456_12_1187341_1.png",
-   "filePath": ""
-  }
- },
- {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187341&lineID=1&programID=35&imageIndex=1",
-  "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202154456_12_1187341_1.png",
-   "filePath": ""
-  }
- },
- {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187341&lineID=4&programID=35&imageIndex=1",
-  "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202154317_12_1187341_4.png",
-   "filePath": ""
-  }
- },
- {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187341&lineID=4&programID=35&imageIndex=1",
-  "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202154317_12_1187341_4.png",
-   "filePath": ""
-  }
- },
- {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187515&lineID=1&programID=35&imageIndex=1",
-  "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202154243_12_1187515_1.png",
-   "filePath": ""
-  }
- },
- {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187515&lineID=1&programID=35&imageIndex=1",
-  "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202154243_12_1187515_1.png",
-   "filePath": ""
-  }
- },
- {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187603&lineID=1&programID=35&imageIndex=1",
-  "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202153332_12_1187603_1.png",
-   "filePath": ""
-  }
- },
- {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187603&lineID=1&programID=35&imageIndex=1",
-  "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202153332_12_1187603_1.png",
-   "filePath": ""
+   "locationID": 12,
+   "locationName": "Lafayette",
+   "address1": "207 Galbert Road",
+   "address2": "",
+   "cityName": "Lafayette",
+   "stateName": "LA",
+   "zip": "70506",
+   "siteTypeID": 3,
+   "phone": "337-237-7370",
+   "phoneCarBuying": "770-892-6121",
+   "phoneUsedCar": "337-443-4888",
+   "taxRate": 0.09,
+   "warrantyDays": 32,
+   "coreDays": 32,
+   "allowsCashReturns": 0,
+   "email": "lafayette@pullapart.com",
+   "passcodeForMiscItems": "False",
+   "retailEmail": "lft1Retail@pullapart.com",
+   "environmentalFeeCap": 1000000.0,
+   "environmentalFeeRate": 0.1,
+   "locationShortName": "lft1",
+   "dateCreated": "0001-01-01T00:00:00",
+   "dateModified": "0001-01-01T00:00:00",
+   "timeZoneId": 0,
+   "honorsDayLightSavingsTime": 0
   }
  },
  {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187571&lineID=1&programID=35&imageIndex=1",
+  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187595&lineID=1&programID=35&imageIndex=1",
   "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202154923_12_1187571_1.png",
+   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261203122223_12_1187595_1.png",
    "filePath": ""
   }
  },
  {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187571&lineID=1&programID=35&imageIndex=1",
+  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187595&lineID=1&programID=35&imageIndex=1",
   "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202154923_12_1187571_1.png",
+   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261203122223_12_1187595_1.png",
    "filePath": ""
   }
  },
  {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187449&lineID=3&programID=35&imageIndex=1",
+  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187653&lineID=1&programID=35&imageIndex=1",
   "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202153750_12_1187449_3.png",
+   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261203120932_12_1187653_1.png",
    "filePath": ""
   }
  },
  {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187449&lineID=3&programID=35&imageIndex=1",
+  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187653&lineID=1&programID=35&imageIndex=1",
   "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202153750_12_1187449_3.png",
+   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261203120932_12_1187653_1.png",
    "filePath": ""
   }
  },
  {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187464&lineID=1&programID=35&imageIndex=1",
+  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187660&lineID=1&programID=35&imageIndex=1",
   "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202154142_12_1187464_1.png",
+   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261203120919_12_1187660_1.png",
    "filePath": ""
   }
  },
  {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187464&lineID=1&programID=35&imageIndex=1",
+  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187660&lineID=1&programID=35&imageIndex=1",
   "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202154142_12_1187464_1.png",
+   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261203120919_12_1187660_1.png",
    "filePath": ""
   }
  },
  {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187534&lineID=1&programID=35&imageIndex=1",
+  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187473&lineID=1&programID=35&imageIndex=1",
   "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202154202_12_1187534_1.png",
+   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261203122356_12_1187473_1.png",
    "filePath": ""
   }
  },
  {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187534&lineID=1&programID=35&imageIndex=1",
+  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187473&lineID=1&programID=35&imageIndex=1",
   "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202154202_12_1187534_1.png",
+   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261203122356_12_1187473_1.png",
    "filePath": ""
   }
  },
  {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187162&lineID=1&programID=35&imageIndex=1",
+  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187546&lineID=1&programID=35&imageIndex=1",
   "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202153237_12_1187162_1.png",
+   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261203122151_12_1187546_1.png",
    "filePath": ""
   }
  },
  {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187162&lineID=1&programID=35&imageIndex=1",
+  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187546&lineID=1&programID=35&imageIndex=1",
   "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202153237_12_1187162_1.png",
+   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261203122151_12_1187546_1.png",
    "filePath": ""
   }
  },
  {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187539&lineID=1&programID=35&imageIndex=1",
+  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187629&lineID=1&programID=35&imageIndex=1",
   "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202154301_12_1187539_1.png",
+   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261203120902_12_1187629_1.png",
    "filePath": ""
   }
  },
  {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187539&lineID=1&programID=35&imageIndex=1",
+  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187629&lineID=1&programID=35&imageIndex=1",
   "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202154301_12_1187539_1.png",
+   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261203120902_12_1187629_1.png",
    "filePath": ""
   }
  },
  {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187540&lineID=1&programID=35&imageIndex=1",
+  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187640&lineID=1&programID=35&imageIndex=1",
   "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202154511_12_1187540_1.png",
+   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261203120844_12_1187640_1.png",
    "filePath": ""
   }
  },
  {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187540&lineID=1&programID=35&imageIndex=1",
+  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187640&lineID=1&programID=35&imageIndex=1",
   "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202154511_12_1187540_1.png",
+   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261203120844_12_1187640_1.png",
    "filePath": ""
   }
  },
  {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187187&lineID=1&programID=35&imageIndex=1",
+  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187431&lineID=1&programID=35&imageIndex=1",
   "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202153319_12_1187187_1.png",
+   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261203120647_12_1187431_1.png",
    "filePath": ""
   }
  },
  {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187187&lineID=1&programID=35&imageIndex=1",
+  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187431&lineID=1&programID=35&imageIndex=1",
   "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202153319_12_1187187_1.png",
+   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261203120647_12_1187431_1.png",
    "filePath": ""
   }
  },
  {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187620&lineID=1&programID=35&imageIndex=1",
+  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187250&lineID=1&programID=35&imageIndex=1",
   "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202153427_12_1187620_1.png",
+   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261203122305_12_1187250_1.png",
    "filePath": ""
   }
  },
  {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187620&lineID=1&programID=35&imageIndex=1",
+  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187250&lineID=1&programID=35&imageIndex=1",
   "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202153427_12_1187620_1.png",
+   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261203122305_12_1187250_1.png",
    "filePath": ""
   }
  },
  {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187606&lineID=1&programID=35&imageIndex=1",
+  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187359&lineID=2&programID=35&imageIndex=1",
   "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202154406_12_1187606_1.png",
+   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261203122248_12_1187359_2.png",
    "filePath": ""
   }
  },
  {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187606&lineID=1&programID=35&imageIndex=1",
+  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187359&lineID=2&programID=35&imageIndex=1",
   "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202154406_12_1187606_1.png",
+   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261203122248_12_1187359_2.png",
    "filePath": ""
   }
  },
  {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187587&lineID=1&programID=35&imageIndex=1",
+  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187452&lineID=1&programID=35&imageIndex=1",
   "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202153413_12_1187587_1.png",
+   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261203122122_12_1187452_1.png",
    "filePath": ""
   }
  },
  {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187587&lineID=1&programID=35&imageIndex=1",
+  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187452&lineID=1&programID=35&imageIndex=1",
   "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202153413_12_1187587_1.png",
+   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261203122122_12_1187452_1.png",
    "filePath": ""
   }
  },
  {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187615&lineID=1&programID=35&imageIndex=1",
+  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187646&lineID=1&programID=35&imageIndex=1",
   "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202154420_12_1187615_1.png",
+   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261203120829_12_1187646_1.png",
    "filePath": ""
   }
  },
  {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187615&lineID=1&programID=35&imageIndex=1",
+  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187646&lineID=1&programID=35&imageIndex=1",
   "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202154420_12_1187615_1.png",
+   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261203120829_12_1187646_1.png",
    "filePath": ""
   }
  },
  {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187637&lineID=1&programID=35&imageIndex=1",
+  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187357&lineID=1&programID=35&imageIndex=1",
   "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202153305_12_1187637_1.png",
+   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261203122339_12_1187357_1.png",
    "filePath": ""
   }
  },
  {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187637&lineID=1&programID=35&imageIndex=1",
+  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187357&lineID=1&programID=35&imageIndex=1",
   "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202153305_12_1187637_1.png",
+   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261203122339_12_1187357_1.png",
    "filePath": ""
   }
  },
  {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187624&lineID=4&programID=35&imageIndex=1",
+  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187427&lineID=1&programID=35&imageIndex=1",
   "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202155029_12_1187624_4.png",
+   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261203121557_12_1187427_1.png",
    "filePath": ""
   }
  },
  {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187624&lineID=4&programID=35&imageIndex=1",
+  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187427&lineID=1&programID=35&imageIndex=1",
   "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202155029_12_1187624_4.png",
+   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261203121557_12_1187427_1.png",
    "filePath": ""
   }
  },
  {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187535&lineID=1&programID=35&imageIndex=1",
+  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187491&lineID=1&programID=35&imageIndex=1",
   "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202154555_12_1187535_1.png",
+   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261203122137_12_1187491_1.png",
    "filePath": ""
   }
  },
  {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187535&lineID=1&programID=35&imageIndex=1",
+  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187491&lineID=1&programID=35&imageIndex=1",
   "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202154555_12_1187535_1.png",
+   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261203122137_12_1187491_1.png",
    "filePath": ""
   }
  },
  {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187602&lineID=1&programID=35&imageIndex=1",
+  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187449&lineID=4&programID=35&imageIndex=1",
   "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202154539_12_1187602_1.png",
+   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261203122205_12_1187449_4.png",
    "filePath": ""
   }
  },
  {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187602&lineID=1&programID=35&imageIndex=1",
+  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187449&lineID=4&programID=35&imageIndex=1",
   "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202154539_12_1187602_1.png",
+   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261203122205_12_1187449_4.png",
    "filePath": ""
   }
  },
  {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187197&lineID=18&programID=35&imageIndex=1",
+  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187449&lineID=5&programID=35&imageIndex=1",
   "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202152940_12_1187197_18.png",
+   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261203122103_12_1187449_5.png",
    "filePath": ""
   }
  },
  {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187197&lineID=18&programID=35&imageIndex=1",
+  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187449&lineID=5&programID=35&imageIndex=1",
   "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202152940_12_1187197_18.png",
+   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261203122103_12_1187449_5.png",
    "filePath": ""
   }
  },
  {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187516&lineID=1&programID=35&imageIndex=1",
+  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187339&lineID=6&programID=35&imageIndex=1",
   "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202155057_12_1187516_1.png",
+   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261203120759_12_1187339_6.png",
    "filePath": ""
   }
  },
  {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187516&lineID=1&programID=35&imageIndex=1",
+  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187339&lineID=6&programID=35&imageIndex=1",
   "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202155057_12_1187516_1.png",
+   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261203120759_12_1187339_6.png",
    "filePath": ""
   }
  },
  {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187489&lineID=1&programID=35&imageIndex=1",
+  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187432&lineID=1&programID=35&imageIndex=1",
   "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202153722_12_1187489_1.png",
+   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261203120714_12_1187432_1.png",
    "filePath": ""
   }
  },
  {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187489&lineID=1&programID=35&imageIndex=1",
+  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187432&lineID=1&programID=35&imageIndex=1",
   "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202153722_12_1187489_1.png",
+   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261203120714_12_1187432_1.png",
    "filePath": ""
   }
  },
  {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187477&lineID=1&programID=35&imageIndex=1",
+  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187576&lineID=1&programID=35&imageIndex=1",
   "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202153700_12_1187477_1.png",
+   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261203120736_12_1187576_1.png",
    "filePath": ""
   }
  },
  {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187477&lineID=1&programID=35&imageIndex=1",
+  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187576&lineID=1&programID=35&imageIndex=1",
   "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202153700_12_1187477_1.png",
+   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261203120736_12_1187576_1.png",
    "filePath": ""
   }
  },
  {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187138&lineID=1&programID=35&imageIndex=1",
+  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187589&lineID=1&programID=35&imageIndex=1",
   "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202153251_12_1187138_1.png",
+   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261203121543_12_1187589_1.png",
    "filePath": ""
   }
  },
  {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187138&lineID=1&programID=35&imageIndex=1",
+  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187589&lineID=1&programID=35&imageIndex=1",
   "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202153251_12_1187138_1.png",
+   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261203121543_12_1187589_1.png",
    "filePath": ""
   }
  },
  {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187593&lineID=1&programID=35&imageIndex=1",
+  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187390&lineID=18&programID=35&imageIndex=1",
   "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202155043_12_1187593_1.png",
+   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261203122321_12_1187390_18.png",
    "filePath": ""
   }
  },
  {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187593&lineID=1&programID=35&imageIndex=1",
+  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187390&lineID=18&programID=35&imageIndex=1",
   "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202155043_12_1187593_1.png",
+   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261203122321_12_1187390_18.png",
    "filePath": ""
   }
  },
  {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187616&lineID=1&programID=35&imageIndex=1",
+  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187390&lineID=26&programID=35&imageIndex=1",
   "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202154221_12_1187616_1.png",
+   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261203122045_12_1187390_26.png",
    "filePath": ""
   }
  },
  {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187616&lineID=1&programID=35&imageIndex=1",
+  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187390&lineID=26&programID=35&imageIndex=1",
   "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202154221_12_1187616_1.png",
+   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261203122045_12_1187390_26.png",
    "filePath": ""
   }
  },
  {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187535&lineID=4&programID=35&imageIndex=1",
+  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187651&lineID=1&programID=35&imageIndex=1",
   "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202155015_12_1187535_4.png",
+   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261203120814_12_1187651_1.png",
    "filePath": ""
   }
  },
@@ -73190,552 +73151,297 @@
     "locationID": 12,
     "exact": [
      {
-      "vinID": 1098861,
-      "ticketID": 1187516,
+      "vinID": 1098519,
+      "ticketID": 1187250,
       "lineID": 1,
       "locID": 12,
       "locName": "Lafayette",
-      "makeID": 16,
-      "makeName": "CHEVROLET",
-      "modelID": 1638,
-      "modelName": "SONIC",
-      "modelYear": 2012,
-      "row": 101,
-      "vin": "1G1JC5SH6C4118930",
-      "dateYardOn": "2026-12-02T14:48:22.24",
-      "vinDecodedId": 141961,
+      "makeID": 24,
+      "makeName": "FORD",
+      "modelID": 678,
+      "modelName": "ESCAPE",
+      "modelYear": 2004,
+      "row": 202,
+      "vin": "1FMYU03144KA80095",
+      "dateYardOn": "2026-12-03T11:19:29.11",
+      "vinDecodedId": 24927,
       "extendedInfo": null
      },
      {
-      "vinID": 1098889,
-      "ticketID": 1187535,
-      "lineID": 4,
-      "locID": 12,
-      "locName": "Lafayette",
-      "makeID": 16,
-      "makeName": "CHEVROLET",
-      "modelID": 146,
-      "modelName": "MALIBU",
-      "modelYear": 2017,
-      "row": 101,
-      "vin": "1G1ZB5ST3HF275370",
-      "dateYardOn": "2026-12-02T14:48:38.34",
-      "vinDecodedId": 209446,
-      "extendedInfo": null
-     },
-     {
-      "vinID": 1098931,
-      "ticketID": 1187571,
+      "vinID": 1098650,
+      "ticketID": 1187357,
       "lineID": 1,
       "locID": 12,
       "locName": "Lafayette",
-      "makeID": 16,
-      "makeName": "CHEVROLET",
-      "modelID": 143,
-      "modelName": "IMPALA",
+      "makeID": 24,
+      "makeName": "FORD",
+      "modelID": 264,
+      "modelName": "TAURUS",
       "modelYear": 2007,
-      "row": 101,
-      "vin": "2G1WT58K279203713",
-      "dateYardOn": "2026-12-02T14:48:55.207",
-      "vinDecodedId": 7255,
+      "row": 202,
+      "vin": "1FAFP53U37A107247",
+      "dateYardOn": "2026-12-03T11:19:11.923",
+      "vinDecodedId": 10191,
       "extendedInfo": null
      },
      {
-      "vinID": 1098943,
-      "ticketID": 1187583,
-      "lineID": 1,
+      "vinID": 1098653,
+      "ticketID": 1187359,
+      "lineID": 2,
       "locID": 12,
       "locName": "Lafayette",
-      "makeID": 15,
-      "makeName": "CADILLAC",
-      "modelID": 121,
-      "modelName": "DEVILLE",
-      "modelYear": 1999,
-      "row": 101,
-      "vin": "1G6KD54YXXU800143",
-      "dateYardOn": "2026-12-02T14:48:49.577",
-      "vinDecodedId": 45459,
+      "makeID": 24,
+      "makeName": "FORD",
+      "modelID": 258,
+      "modelName": "MUSTANG",
+      "modelYear": 2004,
+      "row": 202,
+      "vin": "1FAFP44604F178298",
+      "dateYardOn": "2026-12-03T11:19:37.253",
+      "vinDecodedId": 25761,
       "extendedInfo": null
      },
      {
-      "vinID": 1098953,
-      "ticketID": 1187593,
-      "lineID": 1,
+      "vinID": 1098711,
+      "ticketID": 1187390,
+      "lineID": 18,
       "locID": 12,
       "locName": "Lafayette",
-      "makeID": 16,
-      "makeName": "CHEVROLET",
-      "modelID": 1638,
-      "modelName": "SONIC",
+      "makeID": 24,
+      "makeName": "FORD",
+      "modelID": 687,
+      "modelName": "FOCUS",
+      "modelYear": 2015,
+      "row": 202,
+      "vin": "1FADP3F24FL286018",
+      "dateYardOn": "2026-12-03T11:19:17.263",
+      "vinDecodedId": 194667,
+      "extendedInfo": null
+     },
+     {
+      "vinID": 1098719,
+      "ticketID": 1187390,
+      "lineID": 26,
+      "locID": 12,
+      "locName": "Lafayette",
+      "makeID": 24,
+      "makeName": "FORD",
+      "modelID": 1366,
+      "modelName": "FUSION",
       "modelYear": 2016,
-      "row": 101,
-      "vin": "1G1JA5SH6G4123430",
-      "dateYardOn": "2026-12-02T14:48:29.08",
-      "vinDecodedId": 198381,
+      "row": 202,
+      "vin": "3FA6P0H73GR358376",
+      "dateYardOn": "2026-12-03T11:20:22.02",
+      "vinDecodedId": 199668,
       "extendedInfo": null
      },
      {
-      "vinID": 1098990,
-      "ticketID": 1187624,
+      "vinID": 1098786,
+      "ticketID": 1187449,
       "lineID": 4,
       "locID": 12,
       "locName": "Lafayette",
-      "makeID": 16,
-      "makeName": "CHEVROLET",
-      "modelID": 143,
-      "modelName": "IMPALA",
-      "modelYear": 2011,
-      "row": 101,
-      "vin": "2G1WB5EKXB1187937",
-      "dateYardOn": "2026-12-02T14:48:33.33",
-      "vinDecodedId": 135989,
+      "makeID": 24,
+      "makeName": "FORD",
+      "modelID": 687,
+      "modelName": "FOCUS",
+      "modelYear": 2009,
+      "row": 202,
+      "vin": "1FAHP35N09W220856",
+      "dateYardOn": "2026-12-03T11:19:49.233",
+      "vinDecodedId": 726,
       "extendedInfo": null
      },
      {
-      "vinID": 1099001,
-      "ticketID": 1187627,
-      "lineID": 1,
-      "locID": 12,
-      "locName": "Lafayette",
-      "makeID": 14,
-      "makeName": "BUICK",
-      "modelID": 1334,
-      "modelName": "LESABRE",
-      "modelYear": 2000,
-      "row": 101,
-      "vin": "1G4HP54K5Y4252415",
-      "dateYardOn": "2026-12-02T14:48:43.217",
-      "vinDecodedId": 41484,
-      "extendedInfo": null
-     },
-     {
-      "vinID": 1098785,
+      "vinID": 1098787,
       "ticketID": 1187449,
-      "lineID": 3,
+      "lineID": 5,
       "locID": 12,
       "locName": "Lafayette",
-      "makeID": 56,
-      "makeName": "TOYOTA",
-      "modelID": 852,
-      "modelName": "AVALON",
-      "modelYear": 2007,
-      "row": 322,
-      "vin": "4T1BK36BX7U189090",
-      "dateYardOn": "2026-12-02T14:35:48.713",
-      "vinDecodedId": 12660,
+      "makeID": 24,
+      "makeName": "FORD",
+      "modelID": 1366,
+      "modelName": "FUSION",
+      "modelYear": 2009,
+      "row": 202,
+      "vin": "3FAHP07Z79R215249",
+      "dateYardOn": "2026-12-03T11:20:19",
+      "vinDecodedId": 730,
       "extendedInfo": null
      },
      {
-      "vinID": 1098822,
-      "ticketID": 1187477,
+      "vinID": 1098797,
+      "ticketID": 1187452,
       "lineID": 1,
       "locID": 12,
       "locName": "Lafayette",
-      "makeID": 27,
-      "makeName": "HONDA",
-      "modelID": 276,
-      "modelName": "ACCORD",
-      "modelYear": 2013,
-      "row": 322,
-      "vin": "1HGCR2F57DA062112",
-      "dateYardOn": "2026-12-02T14:36:04.263",
-      "vinDecodedId": 148256,
+      "makeID": 24,
+      "makeName": "FORD",
+      "modelID": 264,
+      "modelName": "TAURUS",
+      "modelYear": 2004,
+      "row": 202,
+      "vin": "1FAFP53UX4A108553",
+      "dateYardOn": "2026-12-03T11:20:09.013",
+      "vinDecodedId": 25901,
       "extendedInfo": null
      },
      {
-      "vinID": 1098834,
-      "ticketID": 1187489,
+      "vinID": 1098818,
+      "ticketID": 1187473,
       "lineID": 1,
       "locID": 12,
       "locName": "Lafayette",
-      "makeID": 36,
-      "makeName": "MAZDA",
-      "modelID": 1271,
-      "modelName": "MAZDA3",
-      "modelYear": 2012,
-      "row": 322,
-      "vin": "JM1BL1UG6C1508081",
-      "dateYardOn": "2026-12-02T14:35:58.613",
-      "vinDecodedId": 137473,
+      "makeID": 35,
+      "makeName": "LINCOLN",
+      "modelID": 1539,
+      "modelName": "TOWN CAR",
+      "modelYear": 1999,
+      "row": 202,
+      "vin": "1LNHM82W3XY698621",
+      "dateYardOn": "2026-12-03T11:19:07.443",
+      "vinDecodedId": 48860,
       "extendedInfo": null
      },
      {
-      "vinID": 1098867,
-      "ticketID": 1187522,
+      "vinID": 1098836,
+      "ticketID": 1187491,
       "lineID": 1,
       "locID": 12,
       "locName": "Lafayette",
-      "makeID": 56,
-      "makeName": "TOYOTA",
-      "modelID": 475,
-      "modelName": "CAMRY",
-      "modelYear": 2002,
-      "row": 322,
-      "vin": "JTDBE32KX20089007",
-      "dateYardOn": "2026-12-02T14:35:53.12",
-      "vinDecodedId": 36935,
+      "makeID": 24,
+      "makeName": "FORD",
+      "modelID": 264,
+      "modelName": "TAURUS",
+      "modelYear": 2008,
+      "row": 202,
+      "vin": "1FAHP24W78G168011",
+      "dateYardOn": "2026-12-03T11:20:01.803",
+      "vinDecodedId": 4416,
       "extendedInfo": null
      },
      {
-      "vinID": 1099006,
-      "ticketID": 1187632,
+      "vinID": 1098906,
+      "ticketID": 1187546,
+      "lineID": 1,
+      "locID": 12,
+      "locName": "Lafayette",
+      "makeID": 24,
+      "makeName": "FORD",
+      "modelID": 258,
+      "modelName": "MUSTANG",
+      "modelYear": 2000,
+      "row": 202,
+      "vin": "1FAFP4045YF103784",
+      "dateYardOn": "2026-12-03T11:19:55.633",
+      "vinDecodedId": 43747,
+      "extendedInfo": null
+     },
+     {
+      "vinID": 1098955,
+      "ticketID": 1187595,
+      "lineID": 1,
+      "locID": 12,
+      "locName": "Lafayette",
+      "makeID": 24,
+      "makeName": "FORD",
+      "modelID": 266,
+      "modelName": "THUNDERBIRD",
+      "modelYear": 1992,
+      "row": 202,
+      "vin": "1FAPP60T2NH146924",
+      "dateYardOn": "2026-12-03T11:19:43.463",
+      "vinDecodedId": 74367,
+      "extendedInfo": null
+     },
+     {
+      "vinID": 1098757,
+      "ticketID": 1187427,
       "lineID": 1,
       "locID": 12,
       "locName": "Lafayette",
       "makeID": 67,
       "makeName": "LEXUS",
-      "modelID": 765,
-      "modelName": "LS 430",
-      "modelYear": 2001,
-      "row": 322,
-      "vin": "JTHBN30F010042930",
-      "dateYardOn": "2026-12-02T14:36:17.123",
-      "vinDecodedId": 40443,
-      "extendedInfo": null
-     },
-     {
-      "vinID": 1098618,
-      "ticketID": 1187341,
-      "lineID": 1,
-      "locID": 12,
-      "locName": "Lafayette",
-      "makeID": 56,
-      "makeName": "TOYOTA",
-      "modelID": 852,
-      "modelName": "AVALON",
-      "modelYear": 2005,
-      "row": 323,
-      "vin": "4T1BK36B15U008388",
-      "dateYardOn": "2026-12-02T14:39:25.65",
-      "vinDecodedId": 22835,
-      "extendedInfo": null
-     },
-     {
-      "vinID": 1098621,
-      "ticketID": 1187341,
-      "lineID": 4,
-      "locID": 12,
-      "locName": "Lafayette",
-      "makeID": 13,
-      "makeName": "BMW",
-      "modelID": 97,
-      "modelName": "X5",
-      "modelYear": 2005,
-      "row": 323,
-      "vin": "5UXFB53575LV12979",
-      "dateYardOn": "2026-12-02T14:40:04.613",
-      "vinDecodedId": 18796,
-      "extendedInfo": null
-     },
-     {
-      "vinID": 1098809,
-      "ticketID": 1187464,
-      "lineID": 1,
-      "locID": 12,
-      "locName": "Lafayette",
-      "makeID": 29,
-      "makeName": "INFINITI",
-      "modelID": 1317,
-      "modelName": "M35",
+      "modelID": 1551,
+      "modelName": "ES 350",
       "modelYear": 2007,
       "row": 323,
-      "vin": "JNKAY01E37M311642",
-      "dateYardOn": "2026-12-02T14:40:27.817",
-      "vinDecodedId": 11637,
+      "vin": "JTHBJ46G872031463",
+      "dateYardOn": "2026-12-03T11:15:20.313",
+      "vinDecodedId": 11818,
       "extendedInfo": null
      },
      {
-      "vinID": 1098828,
-      "ticketID": 1187483,
-      "lineID": 1,
-      "locID": 12,
-      "locName": "Lafayette",
-      "makeID": 41,
-      "makeName": "NISSAN",
-      "modelID": 369,
-      "modelName": "MAXIMA",
-      "modelYear": 2004,
-      "row": 323,
-      "vin": "1N4BA41E64C891817",
-      "dateYardOn": "2026-12-02T14:39:11.45",
-      "vinDecodedId": 27347,
-      "extendedInfo": null
-     },
-     {
-      "vinID": 1098860,
-      "ticketID": 1187515,
-      "lineID": 1,
-      "locID": 12,
-      "locName": "Lafayette",
-      "makeID": 47,
-      "makeName": "PONTIAC",
-      "modelID": 1503,
-      "modelName": "VIBE",
-      "modelYear": 2006,
-      "row": 323,
-      "vin": "5Y2SL65806Z444355",
-      "dateYardOn": "2026-12-02T14:40:15.387",
-      "vinDecodedId": 17885,
-      "extendedInfo": null
-     },
-     {
-      "vinID": 1098880,
-      "ticketID": 1187534,
-      "lineID": 1,
-      "locID": 12,
-      "locName": "Lafayette",
-      "makeID": 27,
-      "makeName": "HONDA",
-      "modelID": 1106,
-      "modelName": "FIT",
-      "modelYear": 2007,
-      "row": 323,
-      "vin": "JHMGD38667S033370",
-      "dateYardOn": "2026-12-02T14:40:24.207",
-      "vinDecodedId": 11501,
-      "extendedInfo": null
-     },
-     {
-      "vinID": 1098886,
-      "ticketID": 1187535,
-      "lineID": 1,
-      "locID": 12,
-      "locName": "Lafayette",
-      "makeID": 13,
-      "makeName": "BMW",
-      "modelID": 72,
-      "modelName": "5 SERIES",
-      "modelYear": 2011,
-      "row": 323,
-      "vin": "WBAFR7C55BC802753",
-      "dateYardOn": "2026-12-02T14:39:00.7",
-      "vinDecodedId": 126022,
-      "extendedInfo": null
-     },
-     {
-      "vinID": 1098899,
-      "ticketID": 1187539,
-      "lineID": 1,
-      "locID": 12,
-      "locName": "Lafayette",
-      "makeID": 56,
-      "makeName": "TOYOTA",
-      "modelID": 475,
-      "modelName": "CAMRY",
-      "modelYear": 2008,
-      "row": 323,
-      "vin": "4T4BE46K68R014517",
-      "dateYardOn": "2026-12-02T14:40:09.963",
-      "vinDecodedId": 6398,
-      "extendedInfo": null
-     },
-     {
-      "vinID": 1098900,
-      "ticketID": 1187540,
-      "lineID": 1,
-      "locID": 12,
-      "locName": "Lafayette",
-      "makeID": 41,
-      "makeName": "NISSAN",
-      "modelID": 368,
-      "modelName": "ALTIMA",
-      "modelYear": 2008,
-      "row": 323,
-      "vin": "1N4AL21E88C165487",
-      "dateYardOn": "2026-12-02T14:39:17.33",
-      "vinDecodedId": 5881,
-      "extendedInfo": null
-     },
-     {
-      "vinID": 1098959,
-      "ticketID": 1187599,
-      "lineID": 1,
-      "locID": 12,
-      "locName": "Lafayette",
-      "makeID": 27,
-      "makeName": "HONDA",
-      "modelID": 276,
-      "modelName": "ACCORD",
-      "modelYear": 2002,
-      "row": 323,
-      "vin": "1HGCG16502A070999",
-      "dateYardOn": "2026-12-02T14:39:51.573",
-      "vinDecodedId": 36058,
-      "extendedInfo": null
-     },
-     {
-      "vinID": 1098962,
-      "ticketID": 1187602,
+      "vinID": 1098949,
+      "ticketID": 1187589,
       "lineID": 1,
       "locID": 12,
       "locName": "Lafayette",
       "makeID": 61,
       "makeName": "KIA",
-      "modelID": 1629,
-      "modelName": "FORTE",
+      "modelID": 1672,
+      "modelName": "CADENZA",
+      "modelYear": 2014,
+      "row": 323,
+      "vin": "KNALN4D7XE5127097",
+      "dateYardOn": "2026-12-03T11:15:10.75",
+      "vinDecodedId": 147395,
+      "extendedInfo": null
+     },
+     {
+      "vinID": 1098614,
+      "ticketID": 1187339,
+      "lineID": 6,
+      "locID": 12,
+      "locName": "Lafayette",
+      "makeID": 16,
+      "makeName": "CHEVROLET",
+      "modelID": 1548,
+      "modelName": "EQUINOX",
       "modelYear": 2011,
-      "row": 323,
-      "vin": "KNAFU4A26B5435050",
-      "dateYardOn": "2026-12-02T14:39:06.3",
-      "vinDecodedId": 128696,
+      "row": 509,
+      "vin": "2CNALPEC7B6442612",
+      "dateYardOn": "2026-12-03T11:04:13.42",
+      "vinDecodedId": 139444,
       "extendedInfo": null
      },
      {
-      "vinID": 1098965,
-      "ticketID": 1187605,
+      "vinID": 1098761,
+      "ticketID": 1187431,
       "lineID": 1,
       "locID": 12,
       "locName": "Lafayette",
-      "makeID": 27,
-      "makeName": "HONDA",
-      "modelID": 276,
-      "modelName": "ACCORD",
-      "modelYear": 1998,
-      "row": 323,
-      "vin": "1HGCG1654WA057517",
-      "dateYardOn": "2026-12-02T14:39:58.727",
-      "vinDecodedId": 53047,
-      "extendedInfo": null
-     },
-     {
-      "vinID": 1098966,
-      "ticketID": 1187606,
-      "lineID": 1,
-      "locID": 12,
-      "locName": "Lafayette",
-      "makeID": 27,
-      "makeName": "HONDA",
-      "modelID": 276,
-      "modelName": "ACCORD",
-      "modelYear": 2009,
-      "row": 323,
-      "vin": "1HGCP26429A174952",
-      "dateYardOn": "2026-12-02T14:39:44.143",
-      "vinDecodedId": 975,
-      "extendedInfo": null
-     },
-     {
-      "vinID": 1098975,
-      "ticketID": 1187615,
-      "lineID": 1,
-      "locID": 12,
-      "locName": "Lafayette",
-      "makeID": 56,
-      "makeName": "TOYOTA",
-      "modelID": 475,
-      "modelName": "CAMRY",
-      "modelYear": 2010,
-      "row": 323,
-      "vin": "4T4BF3EK0AR077756",
-      "dateYardOn": "2026-12-02T14:39:39.283",
-      "vinDecodedId": 125471,
-      "extendedInfo": null
-     },
-     {
-      "vinID": 1098976,
-      "ticketID": 1187616,
-      "lineID": 1,
-      "locID": 12,
-      "locName": "Lafayette",
-      "makeID": 41,
-      "makeName": "NISSAN",
-      "modelID": 1836,
-      "modelName": "VERSA NOTE",
-      "modelYear": 2016,
-      "row": 323,
-      "vin": "3N1CE2CP6GL353927",
-      "dateYardOn": "2026-12-02T14:40:20.257",
-      "vinDecodedId": 204689,
-      "extendedInfo": null
-     },
-     {
-      "vinID": 1098986,
-      "ticketID": 1187623,
-      "lineID": 1,
-      "locID": 12,
-      "locName": "Lafayette",
-      "makeID": 27,
-      "makeName": "HONDA",
-      "modelID": 277,
-      "modelName": "CIVIC",
-      "modelYear": 2000,
-      "row": 323,
-      "vin": "JHMEJ6677YS005902",
-      "dateYardOn": "2026-12-02T14:39:33.293",
-      "vinDecodedId": 44626,
-      "extendedInfo": null
-     },
-     {
-      "vinID": 1098411,
-      "ticketID": 1187197,
-      "lineID": 18,
-      "locID": 12,
-      "locName": "Lafayette",
-      "makeID": 26,
-      "makeName": "GMC",
-      "modelID": 1392,
-      "modelName": "ACADIA",
-      "modelYear": 2011,
-      "row": 508,
-      "vin": "1GKKRRED6BJ194212",
-      "dateYardOn": "2026-12-02T14:28:07.85",
-      "vinDecodedId": 133382,
-      "extendedInfo": null
-     },
-     {
-      "vinID": 1098982,
-      "ticketID": 1187622,
-      "lineID": 1,
-      "locID": 12,
-      "locName": "Lafayette",
-      "makeID": 14,
-      "makeName": "BUICK",
-      "modelID": 609,
-      "modelName": "RENDEZVOUS",
+      "makeID": 24,
+      "makeName": "FORD",
+      "modelID": 1129,
+      "modelName": "F-150",
       "modelYear": 2003,
-      "row": 508,
-      "vin": "3G5DA03E03S519351",
-      "dateYardOn": "2026-12-02T14:28:00.123",
-      "vinDecodedId": 28183,
-      "extendedInfo": null
-     },
-     {
-      "vinID": 1098318,
-      "ticketID": 1187138,
-      "lineID": 1,
-      "locID": 12,
-      "locName": "Lafayette",
-      "makeID": 13,
-      "makeName": "BMW",
-      "modelID": 1335,
-      "modelName": "X3",
-      "modelYear": 2015,
       "row": 509,
-      "vin": "5UXWX9C52F0D48006",
-      "dateYardOn": "2026-12-02T14:31:34.417",
-      "vinDecodedId": 152350,
+      "vin": "1FTRW08L33KB61021",
+      "dateYardOn": "2026-12-03T11:05:19.907",
+      "vinDecodedId": 29875,
       "extendedInfo": null
      },
      {
-      "vinID": 1098342,
-      "ticketID": 1187162,
+      "vinID": 1098762,
+      "ticketID": 1187432,
       "lineID": 1,
       "locID": 12,
       "locName": "Lafayette",
       "makeID": 56,
       "makeName": "TOYOTA",
-      "modelID": 859,
-      "modelName": "RAV4",
-      "modelYear": 2007,
+      "modelID": 861,
+      "modelName": "SIENNA",
+      "modelYear": 2011,
       "row": 509,
-      "vin": "JTMZD33V875060559",
-      "dateYardOn": "2026-12-02T14:31:39.61",
-      "vinDecodedId": 12778,
+      "vin": "5TDKK3DC2BS073234",
+      "dateYardOn": "2026-12-03T11:04:38.64",
+      "vinDecodedId": 133601,
       "extendedInfo": null
      },
      {
-      "vinID": 1098384,
-      "ticketID": 1187187,
+      "vinID": 1098936,
+      "ticketID": 1187576,
       "lineID": 1,
       "locID": 12,
       "locName": "Lafayette",
@@ -73743,118 +73449,67 @@
       "makeName": "FORD",
       "modelID": 1361,
       "modelName": "EDGE",
-      "modelYear": 2008,
+      "modelYear": 2013,
       "row": 509,
-      "vin": "2FMDK39C48BA39660",
-      "dateYardOn": "2026-12-02T14:31:17.55",
-      "vinDecodedId": 3589,
+      "vin": "2FMDK3JC7DBA37309",
+      "dateYardOn": "2026-12-03T11:04:22.38",
+      "vinDecodedId": 139719,
       "extendedInfo": null
      },
      {
-      "vinID": 1098934,
-      "ticketID": 1187574,
+      "vinID": 1099003,
+      "ticketID": 1187629,
       "lineID": 1,
       "locID": 12,
       "locName": "Lafayette",
-      "makeID": 54,
-      "makeName": "SUBARU",
-      "modelID": 841,
-      "modelName": "OUTBACK",
+      "makeID": 21,
+      "makeName": "DODGE",
+      "modelID": 2349,
+      "modelName": "RAM 1500",
+      "modelYear": 2001,
+      "row": 509,
+      "vin": "1B7HC16X91S263341",
+      "dateYardOn": "2026-12-03T11:03:17.647",
+      "vinDecodedId": 38242,
+      "extendedInfo": null
+     },
+     {
+      "vinID": 1099014,
+      "ticketID": 1187640,
+      "lineID": 1,
+      "locID": 12,
+      "locName": "Lafayette",
+      "makeID": 16,
+      "makeName": "CHEVROLET",
+      "modelID": 1555,
+      "modelName": "SILVERADO 1500",
       "modelYear": 2002,
       "row": 509,
-      "vin": "4S3BH665127619417",
-      "dateYardOn": "2026-12-02T14:31:05.32",
-      "vinDecodedId": 36867,
+      "vin": "2GCEC19W321316798",
+      "dateYardOn": "2026-12-03T11:03:25.18",
+      "vinDecodedId": 32893,
       "extendedInfo": null
      },
      {
-      "vinID": 1098947,
-      "ticketID": 1187587,
+      "vinID": 1099020,
+      "ticketID": 1187646,
       "lineID": 1,
       "locID": 12,
       "locName": "Lafayette",
-      "makeID": 17,
-      "makeName": "CHRYSLER",
-      "modelID": 992,
-      "modelName": "TOWN AND COUNTRY",
-      "modelYear": 2009,
+      "makeID": 24,
+      "makeName": "FORD",
+      "modelID": 246,
+      "modelName": "EXPLORER",
+      "modelYear": 2005,
       "row": 509,
-      "vin": "2A8HR54119R612924",
-      "dateYardOn": "2026-12-02T14:30:54.953",
-      "vinDecodedId": 491,
+      "vin": "1FMZU63K85UA25509",
+      "dateYardOn": "2026-12-03T11:03:47.29",
+      "vinDecodedId": 20424,
       "extendedInfo": null
      },
      {
-      "vinID": 1098956,
-      "ticketID": 1187596,
-      "lineID": 1,
-      "locID": 12,
-      "locName": "Lafayette",
-      "makeID": 26,
-      "makeName": "GMC",
-      "modelID": 704,
-      "modelName": "YUKON",
-      "modelYear": 2002,
-      "row": 509,
-      "vin": "1GKEC13Z32R136588",
-      "dateYardOn": "2026-12-02T14:31:00.23",
-      "vinDecodedId": 35948,
-      "extendedInfo": null
-     },
-     {
-      "vinID": 1098963,
-      "ticketID": 1187603,
-      "lineID": 1,
-      "locID": 12,
-      "locName": "Lafayette",
-      "makeID": 26,
-      "makeName": "GMC",
-      "modelID": 1112,
-      "modelName": "SAVANA",
-      "modelYear": 2006,
-      "row": 509,
-      "vin": "1GTFG15X561237085",
-      "dateYardOn": "2026-12-02T14:31:11.073",
-      "vinDecodedId": 16255,
-      "extendedInfo": null
-     },
-     {
-      "vinID": 1098980,
-      "ticketID": 1187620,
-      "lineID": 1,
-      "locID": 12,
-      "locName": "Lafayette",
-      "makeID": 33,
-      "makeName": "JEEP",
-      "modelID": 1384,
-      "modelName": "COMMANDER",
-      "modelYear": 2008,
-      "row": 509,
-      "vin": "1J8HH58NX8C153349",
-      "dateYardOn": "2026-12-02T14:30:49.59",
-      "vinDecodedId": 5321,
-      "extendedInfo": null
-     },
-     {
-      "vinID": 1098987,
-      "ticketID": 1187624,
-      "lineID": 1,
-      "locID": 12,
-      "locName": "Lafayette",
-      "makeID": 26,
-      "makeName": "GMC",
-      "modelID": 690,
-      "modelName": "ENVOY",
-      "modelYear": 2002,
-      "row": 509,
-      "vin": "1GKDS13SX22464293",
-      "dateYardOn": "2026-12-02T14:32:01.333",
-      "vinDecodedId": 35362,
-      "extendedInfo": null
-     },
-     {
-      "vinID": 1099011,
-      "ticketID": 1187637,
+      "vinID": 1099025,
+      "ticketID": 1187651,
       "lineID": 1,
       "locID": 12,
       "locName": "Lafayette",
@@ -73862,11 +73517,45 @@
       "makeName": "DODGE",
       "modelID": 1270,
       "modelName": "JOURNEY",
-      "modelYear": 2010,
+      "modelYear": 2016,
       "row": 509,
-      "vin": "3D4PG4FB5AT266194",
-      "dateYardOn": "2026-12-02T14:31:27.607",
-      "vinDecodedId": 131705,
+      "vin": "3C4PDCBB4GT138737",
+      "dateYardOn": "2026-12-03T11:04:04.89",
+      "vinDecodedId": 198515,
+      "extendedInfo": null
+     },
+     {
+      "vinID": 1099027,
+      "ticketID": 1187653,
+      "lineID": 1,
+      "locID": 12,
+      "locName": "Lafayette",
+      "makeID": 16,
+      "makeName": "CHEVROLET",
+      "modelID": 1185,
+      "modelName": "C/K 1500 SERIES",
+      "modelYear": 1998,
+      "row": 509,
+      "vin": "2GCEC19R7W1168008",
+      "dateYardOn": "2026-12-03T11:01:44.403",
+      "vinDecodedId": 49619,
+      "extendedInfo": null
+     },
+     {
+      "vinID": 1099034,
+      "ticketID": 1187660,
+      "lineID": 1,
+      "locID": 12,
+      "locName": "Lafayette",
+      "makeID": 21,
+      "makeName": "DODGE",
+      "modelID": 2349,
+      "modelName": "RAM 1500",
+      "modelYear": 1998,
+      "row": 509,
+      "vin": "1B7HC13Y4WJ164453",
+      "dateYardOn": "2026-12-03T11:03:10.223",
+      "vinDecodedId": 50325,
       "extendedInfo": null
      }
     ]
@@ -73874,9 +73563,9 @@
   ]
  },
  {
-  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187535&lineID=4&programID=35&imageIndex=1",
+  "url": "https://imageservice.pullapart.com/img/retrieveimage/?locID=12&ticketID=1187651&lineID=1&programID=35&imageIndex=1",
   "data": {
-   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261202155015_12_1187535_4.png",
+   "webPath": "https://papimages.blob.core.windows.net/carinventory/12/2026/12/20261203120814_12_1187651_1.png",
    "filePath": ""
   }
  }
